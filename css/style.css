@@ -1,0 +1,1180 @@
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Chiron+GoRound+TC:wght@200..900&family=Libertinus+Keyboard&family=Story+Script&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Caudex", serif;
+    font-style: normal;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 100%;
+    height: auto;
+    margin: auto;
+    background-color: white;
+}
+
+header {
+    width: 100%;
+    height: 70px;
+    background-color: #311d15;
+}
+
+nav {
+    width: 100%;
+    height: 100px;
+    background-color: #090909ba;
+    float: left;
+    position: sticky;
+    top: 0px;
+    z-index: 10;
+}
+
+.main1 {
+    width: 100%;
+    height: 800px;
+    background-color: burlywood;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/slider/slider_bg_02.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.main2 {
+    width: 100%;
+    height: 150px;
+    background-color: #3F271E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.main3 {
+    width: 380px;
+    height: 550px;
+    background-color: burlywood;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/features/about_img_02.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: 100px;
+    margin-left: 230px;
+    position: relative;
+    float: left;
+}
+
+.box1 {
+    width: 220px;
+    height: 230px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/features/about_img_03.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: absolute;
+    top: 410px;
+    left: 280px;
+}
+
+.main4 {
+    width: 500px;
+    height: 550px;
+    float: right;
+    margin-top: 130px;
+    margin-right: 260px;
+    position: relative;
+}
+
+.main5 {
+    width: 100%;
+    height: 800px;
+    background-color: #f7f5f1;
+    margin-top: 800px;
+    position: relative;
+}
+
+.box2 {
+    width: 300px;
+    height: 250px;
+    background-color: white;
+}
+
+.box3 {
+    width: 70%;
+    height: 450px;
+    background-color: #3F271E;
+    position: absolute;
+    left: 218px;
+    bottom: -225px;
+}
+
+.box4 {
+    width: 245px;
+    height: 100px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/bg/booking-img-2.png');
+    background-repeat: no-repeat;
+    position: absolute;
+    margin-top: 35px;
+    margin-left: -80px;
+}
+
+.box5 {
+    width: 525px;
+    height: 450px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/bg/booking-img.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    margin-top: -371px;
+    margin-left: 539px;
+}
+
+.images img {
+    margin-right: 100px;
+}
+
+.text h5 {
+    color: white;
+    font-size: 22px;
+    padding-left: 200px;
+    padding-top: 200px;
+}
+
+.text h2 {
+    color: white;
+    font-size: 70px;
+    padding-left: 200px;
+}
+
+.text p {
+    color: white;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding-left: 200px;
+}
+
+.text p+a {
+    background-color: #6F3727;
+    border-radius: 10px;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    padding: 16px;
+    margin-top: 50px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 200px;
+}
+
+.text p+a+a {
+    background-color: white;
+    border-radius: 10px;
+    font-size: 15px;
+    text-decoration: none;
+    padding: 16px;
+    color: #6F3727;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-left: 20px;
+}
+
+.heading1 h5 {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #3f271e;
+}
+
+.heading1 h2 {
+    font-size: 50px;
+    color: #101010;
+    margin-bottom: 20px;
+}
+
+.heading1 p {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #777777;
+    font-size: 15px;
+    line-height: 25px;
+    margin-bottom: 10px;
+}
+
+.inner {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.inner a {
+    background-color: #3F271E;
+    text-decoration: none;
+    font-size: 10px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px;
+    left: 370px;
+    bottom: 40px;
+    position: absolute;
+    border-radius: 10px;
+}
+
+.symbol {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 25px;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+header ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+header p {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-left: 20px;
+}
+
+header i {
+    margin-right: 5px;
+    font-size: 16px;
+}
+
+.center ul li:nth-child(8) a {
+    background-color: #3f271e;
+    padding: 15px;
+    border-radius: 4px;
+    font-size: 16px;
+    margin-right: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.center {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding-block: 25px;
+}
+
+.center ul li {
+    display: inline;
+}
+
+.center ul li a {
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    font-size: 18px;
+    position: relative;
+}
+
+.center img {
+    margin-left: 20px;
+}
+
+.image1 {
+    width: 280px;
+    height: 40px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/icon/fe-icon01.png');
+    background-size: 40px;
+    background-repeat: no-repeat;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.box2 h3 {
+    color: #101010;
+    font-size: 26px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.box2 p {
+    color: #777777;
+    font-family: 'Roboto', sans-serif;
+    font-size: 15px;
+    line-height: 26px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.box2 a {
+    text-decoration: none;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    color: #6F3727;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.image2 {
+    width: 280px;
+    height: 40px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/icon/fe-icon04.png');
+    background-size: 40px;
+    background-repeat: no-repeat;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.image3 {
+    width: 280px;
+    height: 40px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/icon/fe-icon05.png');
+    background-size: 40px;
+    background-repeat: no-repeat;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.image4 {
+    width: 280px;
+    height: 40px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/icon/fe-icon06.png');
+    background-size: 40px;
+    background-repeat: no-repeat;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.about {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.box3 img {
+    width: 20px;
+    height: 16px;
+    margin-top: 50px;
+    margin-left: 20px;
+}
+
+.box3 h5 {
+    display: inline;
+    font-size: 22px;
+    color: white;
+}
+
+.box3 h2 {
+    font-size: 48px;
+    color: white;
+    margin-left: 20px;
+    margin-bottom: 15px;
+}
+
+.class1 {
+    color: gray;
+    width: 500px;
+    height: 50px;
+    background-color: #311d15;
+    border-radius: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    padding-left: 15px;
+    border: 0px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+}
+
+.class2 {
+    color: gray;
+    width: 250px;
+    height: 50px;
+    background-color: #311d15;
+    border-radius: 10px;
+    padding-left: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0px;
+    margin-left: 20px;
+}
+
+.class3 {
+    color: gray;
+    width: 250px;
+    height: 50px;
+    background-color: #311d15;
+    border-radius: 10px;
+    padding-left: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0px;
+    margin-bottom: 10px;
+}
+
+.class4 {
+    color: gray;
+    width: 250px;
+    height: 50px;
+    background-color: #311d15;
+    border-radius: 10px;
+    padding-left: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0px;
+    margin-left: 20px;
+    margin-bottom: 40px;
+}
+
+select {
+    color: gray;
+    width: 250px;
+    height: 50px;
+    background-color: #311d15;
+    border-radius: 10px;
+    padding-left: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0px;
+}
+
+.box3 a {
+    color: #311d15;
+    text-decoration: none;
+    padding: 15px 180px;
+    border-radius: 10px;
+    background-color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 0px;
+    margin-left: 20px;
+}
+
+.heading2 {
+    width: 100%;
+    height: 200px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.heading2 h5 {
+    display: inline;
+    font-size: 22px;
+    color: #3f271e;
+}
+
+.heading2 h2 {
+    color: #101010;
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+.heading2 p {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    color: grey;
+    line-height: 26px;
+}
+
+.menubox1 {
+    width: 100%;
+    height: 1500px;
+    background-color: #f7f5f1;
+    margin-top: 350px;
+}
+
+.nice {
+    width: 300px;
+    height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 610px;
+}
+
+.nice a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #3f271e;
+    font-size: 16px;
+    font-family: 'Roboto', sans-serif;
+    border-radius: 10px;
+    padding: 20px 30px;
+}
+
+.itembox {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.itemboxone {
+    width: 550px;
+    height: 1050px;
+    float: left;
+    margin-left: 150px;
+}
+
+.itemboxtwo {
+    width: 550px;
+    height: 1050px;
+    float: right;
+    margin-right: 150px;
+}
+
+.item1 {
+    width: 550px;
+    height: 150px;
+    margin-bottom: 30px;
+}
+
+.item2 {
+    width: 500px;
+    height: 150px;
+}
+
+.item3 {
+    width: 500px;
+    height: 150px;
+}
+
+.item4 {
+    width: 500px;
+    height: 150px;
+}
+
+.item5 {
+    width: 500px;
+    height: 150px;
+}
+
+.item6 {
+    width: 500px;
+    height: 150px;
+}
+
+.pic {
+    width: 150px;
+    height: 150px;
+    float: left;
+    margin-right: 20px;
+}
+
+.bar {
+    width: 150px;
+    height: 150px;
+    float: right;
+    margin-top: -81px;
+    padding-top: 20px;
+}
+
+.pic img {
+    width: 150px;
+    height: 150px;
+}
+
+.item1 h5 {
+    color: #101010;
+    font-size: 26px;
+    padding-bottom: 10px;
+    padding-top: 20px;
+}
+
+.item1 p {
+    color: #777777;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.item1 b {
+    color: #3f271e;
+    font-size: 25px;
+}
+
+.heading3 {
+    width: 100%;
+    height: 250px;
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 250px;
+}
+
+.heading3 h5 {
+    display: inline;
+    font-size: 22px;
+    color: #3f271e;
+}
+
+.heading3 h2 {
+    color: #101010;
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+.heading3 p {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    color: grey;
+    line-height: 26px;
+}
+
+.menubox2 {
+    width: 100%;
+    height: 800px;
+    background-color: #f7f5f1;
+    margin-top: 100px;
+}
+
+.heading4 {
+    width: 100%;
+    height: 200px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.heading4 h5 {
+    display: inline;
+    font-size: 22px;
+    color: #3f271e;
+}
+
+.heading4 h2 {
+    color: #101010;
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+.heading4 p {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    color: grey;
+    line-height: 26px;
+}
+
+.boxes {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.boxes1 {
+    width: 250px;
+    height: 350px;
+    background-color: white;
+}
+
+.divbox1 {
+    width: 250px;
+    height: 250px;
+}
+
+.divbox1 img {
+    width: 250px;
+    height: 250px;
+}
+
+.divbox1 h3 {
+    color: #101010;
+    font-size: 22px;
+    margin-bottom: 12px;
+    padding-left: 12px;
+}
+
+.divbox1 s {
+    color: #b5b5b5;
+    font-size: 22px;
+    padding-left: 12px;
+}
+
+.divbox1 b {
+    color: #595B6B;
+    font-size: 22px;
+    padding-left: 12px;
+}
+
+.menubox3 {
+    width: 100%;
+    height: 600px;
+    background-color: #f7f5f1;
+    margin-top: 100px;
+}
+
+.heading5 {
+    width: 100%;
+    height: 200px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.heading5 h5 {
+    display: inline;
+    font-size: 22px;
+    color: #3f271e;
+}
+
+.heading5 h2 {
+    color: #101010;
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+.heading5 p {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    color: grey;
+    line-height: 26px;
+}
+
+.divwork {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 80px;
+
+}
+
+.divbox2 {
+    width: 500px;
+    height: 250px;
+    background-color: white;
+    border: 1px solid #b7b7b7;
+}
+
+.divboxone {
+    width: 70px;
+    height: 70px;
+    border-radius: 1000px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/testimonial/testi_avatar.png');
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 15px;
+}
+
+.divboxtwo {
+    width: 70px;
+    height: 70px;
+    border-radius: 1000px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/testimonial/testi_avatar_02.png');
+    float: left;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-right: 15px;
+}
+
+.divbox2 img {
+    margin-top: 25px;
+    margin-left: -85px;
+}
+
+.divbox2 h3 {
+    color: #3f271e;
+    font-size: 26px;
+    margin-top: 25px;
+    margin-bottom: 5px;
+}
+
+.divbox2 h6 {
+    color: #3f271e;
+    font-size: 16px;
+}
+
+.divbox2 p {
+    color: #777777;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    margin-top: 15px;
+    margin-left: 20px;
+}
+
+.divboxthree {
+    width: 70px;
+    height: 50px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/testimonial/qt-icon.png');
+    background-size: cover;
+    float: right;
+    margin-top: 20px;
+    margin-right: 20px;
+}
+
+.menubox4 {
+    width: 100%;
+    height: 550px;
+    background-color: #3f271e;
+    margin-top: 100px;
+}
+
+.hello2 {
+    width: 38%;
+    height: 550px;
+    background-color: burlywood;
+    float: left;
+    margin-left: 133px;
+}
+
+.hello3 {
+    width: 50%;
+    height: 550px;
+    background-color: yellow;
+    float: right;
+    margin-right: 49px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/bg/skills-img.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.menubox5 {
+    width: 100%;
+    height: 800px;
+    background-color: #f7f5f1;
+    margin-top: 100px;
+}
+
+.heading6 {
+    width: 100%;
+    height: 200px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.heading6 h5 {
+    display: inline;
+    font-size: 22px;
+    color: #3f271e;
+}
+
+.heading6 h2 {
+    color: #101010;
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+.heading6 p {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    color: grey;
+    line-height: 26px;
+}
+
+.wow {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 100px;
+}
+
+.hello4 {
+    width: 350px;
+    height: 400px;
+    background-color: white;
+}
+
+.hello5 {
+    width: 350px;
+    height: 200px;
+    background-color: black;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/blog/inner_b1.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hello6 {
+    width: 350px;
+    height: 200px;
+    background-color: black;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/blog/inner_b2.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hello7 {
+    width: 350px;
+    height: 200px;
+    background-color: black;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/blog/inner_b3.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.hey1 {
+    width: 150px;
+    height: 30px;
+    background-color: #3f271e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 15px;
+    margin-top: -15px;
+    margin-left: 20px;
+}
+
+.hey2 {
+    width: 150px;
+    height: 30px;
+    background-color: #3f271e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 15px;
+    margin-top: -15px;
+    margin-left: 20px;
+}
+
+.hey3 {
+    width: 150px;
+    height: 30px;
+    background-color: #3f271e;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    margin-bottom: 15px;
+    margin-top: -15px;
+    margin-left: 20px;
+}
+
+.hello4 h3 {
+    color: #101010;
+    ;
+    font-size: 26px;
+    line-height: 30px;
+    margin-bottom: 10px;
+    padding-left: 20px;
+}
+
+.hello4 p {
+    color: #777777;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    line-height: 26px;
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.hello4 a {
+    color: #3f271e;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    border-bottom: 3px solid #3f271e;
+    text-decoration: none;
+    font-weight: 1000px;
+    margin-left: 20px;
+}
+
+.menubox6 {
+    width: 100%;
+    height: 800px;
+    background-color: #f7f5f1;
+    margin-top: 100px;
+}
+
+.heading7 {
+    width: 100%;
+    height: 300px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.heading7 h5 {
+    display: inline;
+    font-size: 22px;
+    color: #3f271e;
+}
+
+.heading7 h2 {
+    color: #101010;
+    font-size: 60px;
+    margin-bottom: 5px;
+}
+
+.heading7 p {
+    font-family: Roboto, sans-serif;
+    font-size: 15px;
+    color: grey;
+    line-height: 26px;
+}
+
+.heading7 input {
+    width: 500px;
+    height: 40px;
+    color: #101010;
+    outline: none;
+    border: none;
+    background-color: #fff;
+    font-size: 12px;
+    font-family: 'Roboto', sans-serif;
+    padding: 26px 20px;
+    border-radius: 10px;
+    margin-top: 40px;
+}
+
+.heading7 a {
+    width: 250px;
+    height: 40px;
+    text-decoration: none;
+    color: white;
+    outline: none;
+    background-color: #3f271e;
+    font-size: 12px;
+    font-family: 'Roboto', sans-serif;
+    padding: 19px 20px;
+    border-radius: 10px;
+    margin-left: -15px;
+    margin-top: 40px;
+}
+
+.menubox7 {
+    width: 100%;
+    height: 800px;
+    background-color: #3f271e;
+    margin-top: 50px;
+}
+
+.alone1 {
+    width: 50%;
+    height: 400px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/gallery/protfolio-img01.png');
+    background-size: cover;
+    float: left;
+}
+
+.alone2 {
+    width: 50%;
+    height: 400px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/gallery/protfolio-img02.png');
+    background-size: cover;
+    float: right;
+}
+
+.alone3 {
+    width: 50%;
+    height: 400px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/gallery/protfolio-img03.png');
+    background-size: cover;
+    float: left;
+}
+
+.alone4 {
+    width: 50%;
+    height: 400px;
+    background-image: url('https://htmldemo.zcubethemes.com/bruin/img/gallery/protfolio-img04.png');
+    background-size: cover;
+    float: right;
+}
+
+.menubox8 {
+    width: 100%;
+    height: 400px;
+    background-color: #3f271e;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.menubox8 img {
+    width: 154px;
+    height: 50px;
+    margin-top: -15px;
+}
+
+.alone5 {
+    width: 25%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 150px;
+}
+
+.alone5 ul li {
+    list-style: none;
+}
+
+.alone5 i {
+    color: white;
+    font-size: 15px;
+    padding-top: 30px;
+}
+
+.alone5 p {
+    color: #fffc;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+    padding-left: 30px;
+    margin-top: -18px;
+}
+
+.alone6 {
+    width: 25%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.alone6 h2 {
+    color: white;
+    font-size: 26px;
+    padding-bottom: 30px;
+    margin-top: 45px;
+}
+
+.alone6 ul li {
+    list-style: none;
+    padding-bottom: 15px;
+}
+
+.alone6 a {
+    text-decoration: none;
+    color: #fffc;
+    font-size: 15px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.alone7 {
+    width: 40%;
+    height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.alone7 h2 {
+    color: white;
+    font-size: 26px;
+    margin-bottom: 30px;
+    margin-top: 67px;
+}
+
+footer {
+    width: 100%;
+    height: 70px;
+    background-color: #311d15;
+}
+
+.symbol2 {
+    display: flex;
+    justify-content: space-between;
+    padding-block: 25px;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+footer ul li {
+    display: inline;
+    margin-right: 20px;
+}
+
+footer p {
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-left: 20px;
+}
+
+footer i {
+    margin-right: 5px;
+    font-size: 16px;
+}
